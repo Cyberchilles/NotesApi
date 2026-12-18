@@ -2,7 +2,7 @@
 
 Autor projektu: [Cyberchilles](https://github.com/Cyberchilles).
 
-Proste API do zapisywania notatek w ASP.NET Core. Dane są przechowywane w SQLite przez Entity Framework Core. Każda notatka należy do użytkownika, który ją utworzył.
+API do zapisywania notatek w ASP.NET Core. Dane są przechowywane w SQLite przez Entity Framework Core. Każda notatka należy do użytkownika, który ją utworzył.
 
 ## Uruchomienie
 
